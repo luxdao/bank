@@ -3,7 +3,7 @@ package bank
 import (
 	"testing"
 
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // Sandbox decides whether this deployment fakes things: simulated chain sends,

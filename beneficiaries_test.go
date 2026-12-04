@@ -7,7 +7,7 @@ import (
 
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // A beneficiary is where money leaves to, so who may delete one is the whole

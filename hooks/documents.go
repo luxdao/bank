@@ -5,7 +5,7 @@ import (
 
 	"github.com/hanzoai/base/apis"
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // RegisterDocumentHooks attaches hooks for KYC document lifecycle.

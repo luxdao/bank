@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.28;
 
-import {Liquid} from "@luxfi/liquid/Liquid.sol";
-import {LiquidPosition} from "@luxfi/liquid/LiquidPosition.sol";
-import {LiquidTransmuter} from "@luxfi/liquid/LiquidTransmuter.sol";
-import {LiquidTokenVault} from "@luxfi/liquid/LiquidTokenVault.sol";
-import {LiquidInitializationParams} from "@luxfi/liquid/interfaces/ILiquid.sol";
-import {ILiquidTransmuter} from "@luxfi/liquid/interfaces/ILiquidTransmuter.sol";
+import {Liquid} from "@luxdao/liquid/Liquid.sol";
+import {LiquidPosition} from "@luxdao/liquid/LiquidPosition.sol";
+import {LiquidTransmuter} from "@luxdao/liquid/LiquidTransmuter.sol";
+import {LiquidTokenVault} from "@luxdao/liquid/LiquidTokenVault.sol";
+import {LiquidInitializationParams} from "@luxdao/liquid/interfaces/ILiquid.sol";
+import {ILiquidTransmuter} from "@luxdao/liquid/interfaces/ILiquidTransmuter.sol";
 import {ERC1967Proxy} from "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol";
 
 /// @title Regent — holds a market's authority only long enough to build it.

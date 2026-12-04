@@ -4,8 +4,8 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
-	"github.com/luxfi/bank/hooks"
+	"lux.network/bank/collections"
+	"lux.network/bank/hooks"
 )
 
 // opened runs onboarding for a fresh identity with the entity type it claims,

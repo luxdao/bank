@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // A send has to reach a chain that can carry it. The sandbox settles against

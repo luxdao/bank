@@ -2,7 +2,7 @@
 pragma solidity ^0.8.31;
 
 import {Script, console} from "forge-std/Script.sol";
-import {LiquidToken} from "@luxfi/standard/liquid/LiquidToken.sol";
+import {LiquidToken} from "@luxdao/standard/liquid/LiquidToken.sol";
 
 /// @title Grants — mint rights for each market, and the deploy key's last act.
 /// @notice A market issues debt by calling `mint` on its synthetic, and

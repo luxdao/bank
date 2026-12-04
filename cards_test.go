@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // The card this route issues is a simulation: the number is the published test

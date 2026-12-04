@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // Webhooks arrive out of order. A transaction that has reached a terminal

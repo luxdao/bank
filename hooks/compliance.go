@@ -12,7 +12,7 @@ import (
 
 	"github.com/hanzoai/base/apis"
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // AML screening threshold in minor units. Transactions above this trigger

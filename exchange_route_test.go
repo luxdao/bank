@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // The rate rule holds at the door as well as in the function: without a rate

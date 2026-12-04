@@ -2,11 +2,11 @@
 pragma solidity ^0.8.31;
 
 import {Script, console} from "forge-std/Script.sol";
-import {WLUX} from "@luxfi/standard/tokens/WLUX.sol";
-import {LRC20B} from "@luxfi/standard/bridge/LRC20B.sol";
-import {BridgedETH} from "@luxfi/standard/bridge/collateral/ETH.sol";
-import {BridgedBTC} from "@luxfi/standard/bridge/collateral/BTC.sol";
-import {LiquidToken} from "@luxfi/standard/liquid/LiquidToken.sol";
+import {WLUX} from "@luxdao/standard/tokens/WLUX.sol";
+import {LRC20B} from "@luxdao/standard/bridge/LRC20B.sol";
+import {BridgedETH} from "@luxdao/standard/bridge/collateral/ETH.sol";
+import {BridgedBTC} from "@luxdao/standard/bridge/collateral/BTC.sol";
+import {LiquidToken} from "@luxdao/standard/liquid/LiquidToken.sol";
 
 /// @title Tokens — the asset layer, deployed per chain.
 /// @notice Two tiers, and they are not interchangeable.

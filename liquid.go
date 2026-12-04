@@ -10,7 +10,7 @@ import (
 	"github.com/hanzoai/base/apis"
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tools/router"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // -----------------------------------------------------------------------------

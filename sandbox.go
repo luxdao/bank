@@ -10,7 +10,7 @@ import (
 	"strings"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // -----------------------------------------------------------------------------

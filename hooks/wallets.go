@@ -4,7 +4,7 @@ import (
 	"log/slog"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // RegisterWalletHooks attaches hooks for wallet lifecycle.

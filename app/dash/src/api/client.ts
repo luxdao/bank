@@ -1,6 +1,6 @@
 import { IAM_TOKEN_KEY } from '@/lib/iam'
 
-// Domain types: ONE scheme. The @luxfi/bank SDK mirrors bankd's Go view
+// Domain types: ONE scheme. The @luxdao/bank SDK mirrors bankd's Go view
 // structs, so every shape has a single definition, imported here and shared by
 // the SDK and the dash. Historical dash names are kept as aliases (AccountView
 // = Account, CardView = Card, Txn = Transaction) so pages need no change.
@@ -20,7 +20,7 @@ import type {
   Account as AccountView,
   Card as CardView,
   Transaction as Txn,
-} from '@luxfi/bank'
+} from '@luxdao/bank'
 export type {
   Balance,
   Wallet,

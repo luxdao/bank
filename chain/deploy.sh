@@ -28,7 +28,7 @@ for v in PRIVATE_KEY OWNER ORACLE; do
 done
 
 # The canonical contracts are the sibling checkouts, not a vendored copy — the
-# tokens come from luxfi/standard and the protocol from luxfi/liquid.
+# tokens come from lux.network/standard and the protocol from lux.network/liquid.
 for repo in standard liquid; do
     [ -d "../../$repo/src" ] || [ -d "../../$repo/contracts" ] || {
         echo "missing sibling checkout ../../$repo" >&2; exit 1; }

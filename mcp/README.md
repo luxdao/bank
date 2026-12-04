@@ -1,8 +1,8 @@
-# @luxfi/bank-mcp
+# @luxdao/bank-mcp
 
 An [MCP](https://modelcontextprotocol.io) server that gives an AI agent typed
 tools over the Lux banking API. It is a thin adapter over
-[`@luxfi/bank`](https://www.npmjs.com/package/@luxfi/bank): every tool calls one
+[`@luxdao/bank`](https://www.npmjs.com/package/@luxdao/bank): every tool calls one
 SDK method, so the wire contract, types, and auth are the SDK's — this package
 adds no logic of its own.
 
@@ -11,7 +11,7 @@ adds no logic of its own.
 ```bash
 BANK_API_URL=https://api.sandbox.lux.financial \
 BANK_TOKEN=<iam-bearer-token> \
-npx @luxfi/bank-mcp
+npx @luxdao/bank-mcp
 ```
 
 Or wire it into a client (e.g. Claude Desktop / Claude Code):
@@ -21,7 +21,7 @@ Or wire it into a client (e.g. Claude Desktop / Claude Code):
   "mcpServers": {
     "lux-bank": {
       "command": "npx",
-      "args": ["-y", "@luxfi/bank-mcp"],
+      "args": ["-y", "@luxdao/bank-mcp"],
       "env": {
         "BANK_API_URL": "https://api.sandbox.lux.financial",
         "BANK_TOKEN": "<iam-bearer-token>"

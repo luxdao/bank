@@ -9,13 +9,13 @@ RUN apk add --no-cache gcc musl-dev git
 # All modules resolve through the public Go proxy (GOPROXY default). Disable
 # only the checksum DB — some luxfi tags were re-published, so sumdb would
 # reject them; go.sum still enforces integrity. Do NOT set GOPRIVATE here: it
-# would force direct git for luxfi/hanzoai modules, which needs credentials the
+# would force direct git for lux.network/hanzoai modules, which needs credentials the
 # container build doesn't have.
 ENV GOSUMDB=off GOFLAGS=-mod=mod
 
 WORKDIR /src
 COPY go.mod go.sum ./
-# First-party luxfi/hanzoai tags get periodically re-published, so the CI Go
+# First-party lux.network/hanzoai tags get periodically re-published, so the CI Go
 # proxy serves a different module zip than the pinned go.sum (edge split-brain →
 # "checksum mismatch / SECURITY ERROR"). Self-heal: attempt the download, and if
 # a mismatch names a module, drop just that module's sum lines and retry (it gets

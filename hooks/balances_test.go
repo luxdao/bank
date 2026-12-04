@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // balanceOf reads one account's balance in a currency, or nil when the account

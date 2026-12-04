@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // The vault catalog is public, like the plan ladder.

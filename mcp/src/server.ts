@@ -3,8 +3,8 @@
 
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js'
-import type { Bank } from '@luxfi/bank'
-import { BankError } from '@luxfi/bank'
+import type { Bank } from '@luxdao/bank'
+import { BankError } from '@luxdao/bank'
 import { tools } from './tools.js'
 
 export function createServer(bank: Bank): McpServer {

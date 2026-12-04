@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // A fee row's type is a closed vocabulary the collection enforces, so a type

@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/bank-dash",
+  "name": "@luxdao/bank-dash",
   "type": "module",
   "packageManager": "pnpm@9.15.0",
   "scripts": {
@@ -27,7 +27,7 @@
     "@fontsource-variable/geist-mono": "^5.2.8",
     "@hanzo/gui": "^8.3.1",
     "@hanzogui/config": "8.1.1",
-    "@luxfi/bank": "^1.4.0",
+    "@luxdao/bank": "^1.4.0",
     "react-native-web": "^0.21.2"
   },
   "pnpm": {

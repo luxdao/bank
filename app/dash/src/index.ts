@@ -1,4 +1,4 @@
-// @luxfi/bank-dash — the Lux Financial product surface.
+// @luxdao/bank-dash — the Lux Financial product surface.
 //
 // Two hosts render it: lux.finance, where it is the whole app, and the Lux
 // Cloud console, where it sits beside a validator's nodes and keys. Both talk

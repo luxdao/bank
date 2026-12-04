@@ -8,7 +8,7 @@ importers:
 
   .:
     dependencies:
-      '@luxfi/bank':
+      '@luxdao/bank':
         specifier: ^1.4.0
         version: 1.4.0
       '@modelcontextprotocol/sdk':
@@ -33,7 +33,7 @@ packages:
     peerDependencies:
       hono: ^4
 
-  '@luxfi/bank@1.4.0':
+  '@luxdao/bank@1.4.0':
     resolution: {integrity: sha512-YpCb3Qx6LEdt4h4wzUQqLnvOcT1fQX/xBj9DnMPawP0SpP4IEE3jJ2nGAxnlNfZ35k8PUb/h1Ikv/uvjS3QaeA==}
 
   '@modelcontextprotocol/sdk@1.30.0':
@@ -417,7 +417,7 @@ snapshots:
     dependencies:
       hono: 4.13.3
 
-  '@luxfi/bank@1.4.0': {}
+  '@luxdao/bank@1.4.0': {}
 
   '@modelcontextprotocol/sdk@1.30.0(zod@3.25.76)':
     dependencies:

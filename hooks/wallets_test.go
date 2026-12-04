@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 func wallet(t *testing.T, app core.App, acct, currency string) *core.Record {

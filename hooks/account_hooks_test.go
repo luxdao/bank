@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // hookedApp is limitApp with the account hooks actually bound, so a record

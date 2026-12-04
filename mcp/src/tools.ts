@@ -4,7 +4,7 @@
 // them uniformly from one list.
 
 import { z } from 'zod'
-import type { Bank } from '@luxfi/bank'
+import type { Bank } from '@luxdao/bank'
 
 // The stored shape is uniform (args typed as the parsed object) so a
 // heterogeneous list of tools with different schemas is one array. Authoring

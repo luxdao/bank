@@ -1,4 +1,4 @@
-# luxfi/bank — built by platform.hanzo.ai, delivered by cd.hanzo.ai.
+# lux.network/bank — built by platform.hanzo.ai, delivered by cd.hanzo.ai.
 #
 # THIS FILE IS THE OPT-IN. A push to git.hanzo.ai fires the platform webhook,
 # which reads this document at the pushed sha, runs the gates, builds one image
@@ -13,11 +13,11 @@ images:
   - name: bankd
     context: .
     dockerfile: ./Dockerfile
-    repo: ghcr.io/luxfi/bank
+    repo: oci.hanzo.ai/luxdao/bank
   - name: bank-dash
     context: .
     dockerfile: ./app/dash/Dockerfile
-    repo: ghcr.io/luxfi/bank-dash
+    repo: oci.hanzo.ai/luxdao/bank-dash
 
 build:
   matrix:

@@ -1,11 +1,11 @@
 {
-  "name": "@luxfi/bank",
+  "name": "@luxdao/bank",
   "version": "1.4.0",
   "description": "Typed client for the Lux banking API (/v1/bank) \u2014 accounts, payments, cards, crypto, FX, and membership plans.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/luxfi/bank.git",
+    "url": "git+https://github.com/luxdao/bank.git",
     "directory": "sdk"
   },
   "type": "module",

@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { Bank, BankError } from '@luxfi/bank'
+import { Bank, BankError } from '@luxdao/bank'
 import { tools } from '../src/tools.ts'
 
 // A Bank backed by a fake fetch that records the call and returns a canned body.

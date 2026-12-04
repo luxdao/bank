@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // -----------------------------------------------------------------------------

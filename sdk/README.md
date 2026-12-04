@@ -1,4 +1,4 @@
-# @luxfi/bank
+# @luxdao/bank
 
 Typed client for the Lux banking API (`/v1/bank`) — accounts, transfers,
 payments, beneficiaries, cards, crypto, exchange, FX, and membership plans.
@@ -6,7 +6,7 @@ Sandbox and production serve the identical contract (LP-3040); point the
 client at either.
 
 ```ts
-import { Bank } from '@luxfi/bank'
+import { Bank } from '@luxdao/bank'
 
 const bank = new Bank({
   baseUrl: 'https://api.sandbox.lux.financial',

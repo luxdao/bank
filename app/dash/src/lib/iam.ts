@@ -4,7 +4,7 @@
 // resolve under this origin (no CORS, no hand-rolled OAuth).
 //
 // The client is `lux-financial`, the public PKCE client every browser surface of
-// Lux Financial signs in through (declared in luxfi/universe
+// Lux Financial signs in through (declared in lux.network/universe
 // infra/k8s/iam/provision.yaml). `lux-bank` is bankd's own service identity,
 // never a browser's.
 import type { IAMConfig } from '@hanzo/iam/browser'

@@ -18,12 +18,12 @@ import (
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tests"
 	"github.com/hanzoai/dbx"
-	"github.com/luxfi/bank/collections"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/accounts"
-	"github.com/luxfi/geth/common"
-	bip32 "github.com/luxfi/go-bip32"
-	bip39 "github.com/luxfi/go-bip39"
+	"lux.network/bank/collections"
+	"lux.network/crypto"
+	"lux.network/geth/accounts"
+	"lux.network/geth/common"
+	bip32 "lux.network/go-bip32"
+	bip39 "lux.network/go-bip39"
 )
 
 // -----------------------------------------------------------------------------

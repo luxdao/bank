@@ -9,10 +9,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/geth/accounts"
-	"github.com/luxfi/geth/common"
-	bip32 "github.com/luxfi/go-bip32"
-	bip39 "github.com/luxfi/go-bip39"
+	"lux.network/geth/accounts"
+	"lux.network/geth/common"
+	bip32 "lux.network/go-bip32"
+	bip39 "lux.network/go-bip39"
 )
 
 // -----------------------------------------------------------------------------

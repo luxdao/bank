@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/crypto"
+	"lux.network/crypto"
 )
 
 // -----------------------------------------------------------------------------
@@ -18,7 +18,7 @@ import (
 // -----------------------------------------------------------------------------
 
 // protocolSignatures is the Solidity that produces each selector, transcribed
-// from luxfi/liquid: Undercollateralized and UnauthorizedAccountAccessError from
+// from lux.network/liquid: Undercollateralized and UnauthorizedAccountAccessError from
 // src/interfaces/ILiquid.sol, the four bare ones from src/base/Errors.sol,
 // ERC20CallFailed from src/libraries/TokenUtils.sol.
 //
@@ -52,7 +52,7 @@ func TestProtocolSelectorsMatchTheContract(t *testing.T) {
 	for selector, name := range liquidErrors {
 		sig, known := protocolSignatures[selector]
 		if !known {
-			t.Errorf("%s (%s) has no signature recorded — add it, and verify it against luxfi/liquid", selector, name)
+			t.Errorf("%s (%s) has no signature recorded — add it, and verify it against lux.network/liquid", selector, name)
 			continue
 		}
 		want := fmt.Sprintf("0x%x", crypto.Keccak256([]byte(sig))[:4])

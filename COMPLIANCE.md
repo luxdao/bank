@@ -400,7 +400,7 @@ register layer. `chain/deploy/*.json` carries addresses and no authority map;
 `bankd` reads the addresses and never asks. A customer cannot find out from the
 product whether their position can be frozen by anyone, and neither can a
 reviewer reading this repository. That question has to be answered from the
-token sources in `luxfi/standard` before any claim about it is made in either
+token sources in `lux.network/standard` before any claim about it is made in either
 direction.
 
 **Vault descriptions still carry advice-flavoured copy, and they render on two

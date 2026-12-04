@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // With no SMTP host the notification is skipped, not failed. A bank that cannot

@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // onHolder points the deployment at self-custody with a chain configured — the

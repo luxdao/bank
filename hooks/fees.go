@@ -7,7 +7,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // Fee schedule: amount in basis points (1 bp = 0.01%).

@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // KYC is the sandbox onboarding payload. In sandbox mode every applicant is

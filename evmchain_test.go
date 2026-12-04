@@ -14,8 +14,8 @@ import (
 
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 )
 
 // -----------------------------------------------------------------------------

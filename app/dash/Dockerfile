@@ -1,4 +1,4 @@
-# Lux Financial customer dashboard (@luxfi/bank-dash).
+# Lux Financial customer dashboard (@luxdao/bank-dash).
 #
 # Stage 1 builds the Vite SPA. Stage 2 builds the tiny stdlib static+proxy
 # server (dashd) that serves it and forwards /v1 to bankd — no nginx/caddy.

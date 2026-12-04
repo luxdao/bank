@@ -1,7 +1,7 @@
 {
-  "name": "@luxfi/bank-mcp",
+  "name": "@luxdao/bank-mcp",
   "version": "1.1.0",
-  "description": "MCP server for the Lux banking API \u2014 gives agents typed bank tools (accounts, payments, cards, crypto, exchange, plans) over the @luxfi/bank client.",
+  "description": "MCP server for the Lux banking API \u2014 gives agents typed bank tools (accounts, payments, cards, crypto, exchange, plans) over the @luxdao/bank client.",
   "license": "MIT",
   "type": "module",
   "bin": {
@@ -19,7 +19,7 @@
     "test": "node --test test/tools.test.ts"
   },
   "dependencies": {
-    "@luxfi/bank": "^1.4.0",
+    "@luxdao/bank": "^1.4.0",
     "@modelcontextprotocol/sdk": "^1.30.0",
     "zod": "^3.23.0"
   },

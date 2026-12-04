@@ -6,7 +6,7 @@ import (
 
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tools/filesystem"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // onePixelPNG is a valid 1x1 PNG — the collection mime-checks what it stores,

@@ -9,7 +9,7 @@
 # instead (see LLM.md, Running).
 services:
   bankd:
-    image: ghcr.io/luxfi/bank:${TAG:-main}
+    image: oci.hanzo.ai/luxdao/bank:${TAG:-main}
     # The data dir is explicit: a compiled bankd otherwise keeps its database
     # beside the executable, which a volume mount would not cover.
     command: ["--dir", "/data"]
@@ -20,7 +20,7 @@ services:
     restart: unless-stopped
 
   dash:
-    image: ghcr.io/luxfi/bank-dash:${TAG:-main}
+    image: oci.hanzo.ai/luxdao/bank-dash:${TAG:-main}
     environment:
       BANK_UPSTREAM: http://bankd:8070
     ports:

@@ -6,8 +6,8 @@ import (
 
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
-	"github.com/luxfi/bank/hooks"
+	"lux.network/bank/collections"
+	"lux.network/bank/hooks"
 )
 
 // newBankApp returns a live, in-process bank app on a temp SQLite: every

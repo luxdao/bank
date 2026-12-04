@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // venue stands in for a DEX read surface serving the markets given. It is not a

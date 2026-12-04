@@ -1,4 +1,4 @@
-// @luxfi/bank — typed client for the Lux banking API (/v1/bank).
+// @luxdao/bank — typed client for the Lux banking API (/v1/bank).
 // One surface: accounts, transfers, payments, beneficiaries, cards (with the
 // provider-neutral issuer lifecycle), crypto, exchange, and membership plans.
 // Sandbox and production serve the identical contract (LP-3040).

@@ -14,15 +14,15 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/crypto"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/accounts"
-	"github.com/luxfi/geth/accounts/abi"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethclient"
-	bip32 "github.com/luxfi/go-bip32"
-	bip39 "github.com/luxfi/go-bip39"
+	"lux.network/crypto"
+	ethereum "lux.network/geth"
+	"lux.network/geth/accounts"
+	"lux.network/geth/accounts/abi"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethclient"
+	bip32 "lux.network/go-bip32"
+	bip39 "lux.network/go-bip39"
 )
 
 // -----------------------------------------------------------------------------
@@ -394,8 +394,8 @@ func (c *evmChain) derive(branch, index uint32) (*ecdsa.PrivateKey, error) {
 	return k, nil
 }
 
-// addressOf is the account address a signing key controls. luxfi/crypto and
-// luxfi/geth each carry their own Address type over the same twenty bytes, so
+// addressOf is the account address a signing key controls. lux.network/crypto and
+// lux.network/geth each carry their own Address type over the same twenty bytes, so
 // the conversion happens here once rather than at every call site.
 func addressOf(key *ecdsa.PrivateKey) common.Address {
 	a := crypto.PubkeyToAddress(key.PublicKey)

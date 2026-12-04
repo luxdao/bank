@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.28;
 
-import {ITokenAdapter} from "@luxfi/liquid/interfaces/ITokenAdapter.sol";
+import {ITokenAdapter} from "@luxdao/liquid/interfaces/ITokenAdapter.sol";
 import {IERC20Metadata} from "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol";
 
 /// @title Index — what one whole unit of collateral is worth in its own synthetic.

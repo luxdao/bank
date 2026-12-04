@@ -8,9 +8,9 @@ import (
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/plugins/migratecmd"
 	"github.com/hanzoai/base/plugins/org"
-	bank "github.com/luxfi/bank"
-	"github.com/luxfi/bank/collections"
-	"github.com/luxfi/bank/hooks"
+	bank "lux.network/bank"
+	"lux.network/bank/collections"
+	"lux.network/bank/hooks"
 )
 
 // envOr returns the env value or fallback if unset / empty.

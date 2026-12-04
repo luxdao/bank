@@ -1,5 +1,5 @@
-# The Lux Financial on-chain stack. The tokens come from luxfi/standard and the
-# self-repaying-loan protocol from luxfi/liquid; this broadcasts them, hands the
+# The Lux Financial on-chain stack. The tokens come from lux.network/standard and the
+# self-repaying-loan protocol from lux.network/liquid; this broadcasts them, hands the
 # result to its owner, and records the addresses.
 #
 # Two contracts are defined here, both under the protocol's pragma, and both
@@ -34,7 +34,7 @@ remappings = [
     "forge-std/=lib/standard/lib/forge-std/src/",
     "@openzeppelin/contracts/=lib/standard/lib/openzeppelin-contracts/contracts/",
     "solmate/=lib/standard/lib/solmate/src/",
-    "@luxfi/standard/=lib/standard/contracts/",
+    "@luxdao/standard/=lib/standard/contracts/",
 ]
 
 [profile.protocol]
@@ -59,13 +59,13 @@ remappings = [
     "@openzeppelin/contracts/=lib/liquid/lib/openzeppelin-contracts/contracts/",
     "openzeppelin-contracts-upgradeable/=lib/liquid/lib/openzeppelin-contracts-upgradeable/contracts/",
     "@chainlink/contracts/=lib/liquid/lib/chainlink-brownie-contracts/contracts/",
-    "@luxfi/oz/=lib/liquid/lib/openzeppelin-contracts/contracts/",
-    "@luxfi/oz-upgradeable/=lib/liquid/lib/openzeppelin-contracts-upgradeable/contracts/",
-    "@luxfi/erc-3643/=lib/liquid/lib/erc-3643/",
-    "@luxfi/onchain-id/=lib/liquid/lib/onchain-id/",
+    "@luxdao/oz/=lib/liquid/lib/openzeppelin-contracts/contracts/",
+    "@luxdao/oz-upgradeable/=lib/liquid/lib/openzeppelin-contracts-upgradeable/contracts/",
+    "@luxdao/erc-3643/=lib/liquid/lib/erc-3643/",
+    "@luxdao/onchain-id/=lib/liquid/lib/onchain-id/",
     "@onchain-id/solidity/=lib/liquid/lib/onchain-id/",
     "@permit2/=lib/liquid/lib/permit2/src/",
-    "@luxfi/liquid/=lib/liquid/src/",
+    "@luxdao/liquid/=lib/liquid/src/",
 ]
 
 [profile.grants]
@@ -85,7 +85,7 @@ remappings = [
     "forge-std/=lib/standard/lib/forge-std/src/",
     "@openzeppelin/contracts/=lib/standard/lib/openzeppelin-contracts/contracts/",
     "solmate/=lib/standard/lib/solmate/src/",
-    "@luxfi/standard/=lib/standard/contracts/",
+    "@luxdao/standard/=lib/standard/contracts/",
 ]
 
 [profile.default]

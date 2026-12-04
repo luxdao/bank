@@ -4,7 +4,7 @@ import (
 	"errors"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // RegisterAuditHooks makes the audit_log collection immutable by blocking

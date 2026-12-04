@@ -12,7 +12,7 @@ import (
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/notify"
 	"github.com/hanzoai/notify/service/mail"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // RegisterEmailHooks sends notifications on key lifecycle events.

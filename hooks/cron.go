@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // RegisterCronJobs sets up scheduled tasks on the Base cron.

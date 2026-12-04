@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // staleTx writes a transaction with an explicit created stamp.

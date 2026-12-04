@@ -14,7 +14,7 @@ import (
 	"github.com/hanzoai/base/apis"
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tools/hook"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // Allowed status transitions. Any transition not listed is rejected.

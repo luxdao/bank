@@ -6,7 +6,7 @@ import (
 
 	"github.com/hanzoai/base/core"
 
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // SupportedFiat and SupportedCrypto are what the pickers offer, and the pricing

@@ -203,7 +203,7 @@ position still counts debt in USD cents.
 ### On-chain deployment (chain/)
 
 A foundry project that wires two canonical repos together: tokens from
-`luxfi/standard`, the self-repaying-loan protocol from `luxfi/liquid`, reached
+`lux.network/standard`, the self-repaying-loan protocol from `lux.network/liquid`, reached
 through `chain/lib/{standard,liquid}` symlinks. Those point at checkouts, so what
 gets pinned is the source and not a tag: `chain/pins` holds a hash over the
 content of every `.sol` file in each step's import closure, and `deploy.sh`
@@ -503,7 +503,7 @@ What makes the MPC layer honest here is that the customer runs the nodes; we do
 not hold a share to combine.
 
 **Non-custodial is about the HOLDER authority, not all of them.** `Authority.sol`
-in `luxfi/standard` separates HOLDER from REGISTER, and REGISTER is what a
+in `lux.network/standard` separates HOLDER from REGISTER, and REGISTER is what a
 transfer agent needs: correction, freeze, reissue, court order, lost-key
 recovery, estates. A register authority never holds a key — it corrects the
 record. Giving that up is not what non-custodial means, and giving it up would
@@ -587,7 +587,7 @@ backs the bridge is not established anywhere. See COMPLIANCE.md.
 
 ## The dash is also a library
 
-`app/dash` builds twice: the app, and `@luxfi/bank-dash` (`vite.lib.config.ts`,
+`app/dash` builds twice: the app, and `@luxdao/bank-dash` (`vite.lib.config.ts`,
 `src/index.ts`, `src/Finance.tsx`). lux.finance renders it whole; the Lux Cloud
 console renders the same screens beside a validator's nodes and keys.
 
@@ -707,7 +707,7 @@ told the LTV ceiling refused their borrow or handed an opaque RPC error. All
 eight were correct, including the two a plausible guess gets wrong —
 `BurnLimitExceeded` carries `(amount, available)`, and the error is really named
 `UnauthorizedAccountAccessError`. The test recomputes each from the signature it
-claims to be, so the table cannot drift from `luxfi/liquid`.
+claims to be, so the table cannot drift from `lux.network/liquid`.
 
 ### Two writes that are one act
 
@@ -1062,8 +1062,8 @@ docker compose up      # builds and runs on port 8070
 Built by platform.hanzo.ai from the root `hanzo.yml` on a push to git.hanzo.ai,
 delivered by cd.hanzo.ai onto `do-sfo3-lux-k8s/lux-bank`: `bankd` + `bank-dash`
 (app.lux.financial) and `bankd-sandbox` + `bank-dash-sandbox`
-(sandbox.lux.financial) advance off the two images `ghcr.io/luxfi/bank` and
-`ghcr.io/luxfi/bank-dash`. The cluster is linux/amd64 (DOKS has no arm64), so
+(sandbox.lux.financial) advance off the two images `oci.hanzo.ai/luxdao/bank` and
+`oci.hanzo.ai/luxdao/bank-dash`. The cluster is linux/amd64 (DOKS has no arm64), so
 images build on the amd64 CI runners, never locally on an arm64 box.
 
 Both images are verified to build AND run: `docker build .` (bankd) and
@@ -1077,7 +1077,7 @@ Build invariants (each was a real breaker, now fixed — keep them):
   `CGO_ENABLED=1` makes bankd exit at startup.
 - `app/dash/Dockerfile` copies `.npmrc` before `pnpm install` (the @hanzo/gui
   umbrella needs `node-linker=hoisted` at install).
-- `app/dash` depends on the published `@luxfi/bank`, not `file:` — the Docker
+- `app/dash` depends on the published `@luxdao/bank`, not `file:` — the Docker
   context is `app/dash`, so a sibling `file:` path can't resolve.
 
 ### Self-hosting

@@ -2,10 +2,10 @@
 pragma solidity 0.8.28;
 
 import {Script, console} from "forge-std/Script.sol";
-import {Liquid} from "@luxfi/liquid/Liquid.sol";
-import {LiquidTokenVault} from "@luxfi/liquid/LiquidTokenVault.sol";
-import {LiquidInitializationParams} from "@luxfi/liquid/interfaces/ILiquid.sol";
-import {ILiquidTransmuter} from "@luxfi/liquid/interfaces/ILiquidTransmuter.sol";
+import {Liquid} from "@luxdao/liquid/Liquid.sol";
+import {LiquidTokenVault} from "@luxdao/liquid/LiquidTokenVault.sol";
+import {LiquidInitializationParams} from "@luxdao/liquid/interfaces/ILiquid.sol";
+import {ILiquidTransmuter} from "@luxdao/liquid/interfaces/ILiquidTransmuter.sol";
 import {Index} from "./Index.sol";
 import {Regent} from "./Regent.sol";
 

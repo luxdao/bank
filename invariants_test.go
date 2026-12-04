@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // A refused movement leaves no money behind. The debit hold is written by one

@@ -9,7 +9,7 @@ import (
 
 	"github.com/hanzoai/base/core"
 	"github.com/hanzoai/base/tests"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // seedSuperuserOnly mints a superuser with no account, so onboarding has work

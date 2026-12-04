@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // debit puts one outbound transaction through the hooks and reports whether the

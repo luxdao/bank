@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"github.com/hanzoai/base/core"
-	"github.com/luxfi/bank/collections"
+	"lux.network/bank/collections"
 )
 
 // -----------------------------------------------------------------------------
@@ -267,7 +267,7 @@ func (simCustodian) Market(core.App, *core.Record, string) (Market, error) { ret
 // holder — the account's own address, and no key here at all.
 //
 // Named for the authority it leaves where it found it. Authority.sol in
-// luxfi/standard separates HOLDER from REGISTER, and this is the first of the
+// lux.network/standard separates HOLDER from REGISTER, and this is the first of the
 // two: whoever holds the key. The second is the transfer agent's, it corrects
 // the record rather than signing, and giving it up is not what non-custody
 // means — see COMPLIANCE.md.
